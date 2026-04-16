@@ -1,0 +1,16 @@
+# Banco de dados SQLite
+*.db
+*.db-journal
+
+# Temporários e Logs
+*.log
+.tmp/
+.temp/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Configurações de IDE
+.vscode/
+.idea/
